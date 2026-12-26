@@ -343,6 +343,26 @@
         color: var(--primary);
     }
 
+    /* ============== HIGHLIGHT BANNER ============== */
+    .highlight-banner {
+        background: var(--surface);
+        border-left: 5px solid var(--primary);
+        border-radius: 12px;
+        padding: 24px 26px;
+        box-shadow: var(--shadow);
+        margin-bottom: 26px;
+    }
+
+    .highlight-banner h3 {
+        margin-bottom: 10px;
+        font-size: 1.25em;
+    }
+
+    .highlight-banner p {
+        margin-top: 0;
+        margin-bottom: 10px;
+    }
+
     /* ============== TAGS & LISTS ============== */
     .tags {
         display: flex;
@@ -467,6 +487,40 @@
         font-size: 0.95em;
     }
 
+    /* ============== ROLE MODEL CARDS ============== */
+    .role-card {
+        background: #f6faff;
+        border: 1px solid var(--border);
+        border-top: 4px solid var(--accent);
+        border-radius: 12px;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 12px;
+    }
+
+    .role-card h4 {
+        margin: 0 0 4px 0;
+        font-size: 1.15em;
+        color: var(--primary);
+    }
+
+    .role-meta {
+        font-size: 0.88em;
+        color: var(--accent);
+        font-weight: 600;
+        margin-bottom: 8px;
+    }
+
+    .role-takeaway {
+        background: var(--surface);
+        border-left: 3px solid var(--primary);
+        padding: 10px 12px;
+        border-radius: 6px;
+        font-size: 0.9em;
+    }
+
     footer {
         background-color: var(--surface);
         color: var(--primary);
@@ -525,7 +579,6 @@
     <!-- ==================== 1. WELCOME ==================== -->
     <section id="welcome" class="section active">
         <div class="hero">
-            <!-- Update filename if your photo is named "photo cv.jpg" -->
             <img src="photo cv.jpg" class="photo" alt="Portrait of Mouad Mardy">
             <h1>Mouad Mardy</h1>
             <div class="hero-subtitle">2<sup>nd</sup>-Year Engineering Student &mdash; Systems &amp; Network Architecture (ASR)</div>
@@ -533,7 +586,6 @@
                 INP-ENSEEIHT, Toulouse &nbsp;|&nbsp;
                 +33 7 59 33 07 98 &nbsp;|&nbsp;
                 <a href="mailto:mardymouad29@gmail.com">mardymouad29@gmail.com</a>
-                <!-- TODO (CAM requirement): Add your official @etu.toulouse-inp.fr email address once confirmed -->
             </div>
             <p class="hero-text">
                 2<sup>nd</sup>-year engineering student in Digital Sciences at <strong>INP-ENSEEIHT</strong>
@@ -545,13 +597,9 @@
             </p>
             <div class="links">
                 <a class="btn" href="cv_Mardy_Mouad.pdf" target="_blank" rel="noopener">CV (French)</a>
-                <!-- Replace cv_Mardy_Mouad_EN.pdf with your final English CV filename -->
                 <a class="btn" href="cv_Mardy_Mouad_EN.pdf" target="_blank" rel="noopener">CV (English)</a>
                 <a class="btn btn-outline" href="https://www.linkedin.com/in/mardy-mouad-4bab75386?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank" rel="noopener">LinkedIn</a>
                 <a class="btn btn-outline" href="video (1).mp4" target="_blank" rel="noopener">Pitch Video</a>
-                <!-- Uncomment and update once your GitHub repositories are cleaned up with READMEs:
-                <a class="btn btn-outline" href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener">GitHub</a>
-                -->
             </div>
         </div>
 
@@ -564,8 +612,8 @@
             </div>
             <div class="stat-card">
                 <h4>International Mobility</h4>
-                <p>17-week target mobility in S9 aligned with ASR &amp; Cybersecurity</p>
-                <span class="status-pill">S7 Planning</span>
+                <p>Exempt (international student studying in France); optional S9 exchange explored</p>
+                <span class="status-pill">Exempt &middot; Optional Plan</span>
             </div>
             <div class="stat-card">
                 <h4>Civic Engagement</h4>
@@ -642,7 +690,6 @@
                 </div>
                 <div class="takeaway">
                     <strong>Key Takeaway:</strong> Strengthened practical skills in service isolation, reproducible deployment, and distributed network architecture.
-                    <!-- Optional: Add link to GitHub repo, architecture diagram, or PDF report -->
                 </div>
             </div>
 
@@ -668,7 +715,7 @@
                     </div>
                     <div class="star-box">
                         <strong>Evaluation</strong>
-                        <p>Evaluated classification performance on a reference dataset using precision, recall, and false-positive rate metrics.<!-- TODO: Insert your exact verified precision/recall/dataset name if you want metrics here --></p>
+                        <p>Evaluated classification performance on a reference dataset using precision, recall, and false-positive rate metrics.</p>
                     </div>
                 </div>
                 <div class="takeaway">
@@ -808,12 +855,52 @@
     <section id="mobility" class="section">
         <h2>International Mobility</h2>
         <p class="section-intro">
-            Preparing my <strong>17-week international mobility project (S9)</strong> aligned with my focus on
-            Systems &amp; Network Architecture, Cybersecurity, and Applied AI.
+            My international journey already began before entering the S9 mobility window. Below I explain
+            my current mobility status as an international student, followed by optional destinations
+            that align with my specialization in Systems, Networks &amp; Cybersecurity.
         </p>
 
+        <!-- NEW: Clear, well-developed status statement -->
+        <div class="highlight-banner">
+            <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px; margin-bottom:10px;">
+                <h3 style="margin:0;">Mobility Requirement Status: Already Fulfilled (Not Mandatory)</h3>
+                <span class="date-tag">International Student</span>
+            </div>
+            <p>
+                As an <strong>international student already studying abroad in France</strong>, an additional
+                academic mobility semester is <strong>not mandatory</strong> for me to validate my engineering
+                degree at INP-ENSEEIHT. Moving from <strong>Casablanca, Morocco</strong> (where I completed my
+                Baccalaureate and CPGE MPSI/MP) to <strong>Toulouse, France</strong> already represents a full,
+                long-term international immersion in a new academic, cultural, and professional ecosystem.
+            </p>
+            <p>
+                Through this experience, I have already built and demonstrated the core competencies that
+                international mobility aims to develop:
+            </p>
+            <div class="grid-3" style="margin-top:14px;">
+                <div class="star-box">
+                    <strong>Autonomy &amp; Adaptability</strong>
+                    <p>Managing academic life, housing, administrative procedures, and daily integration independently in a foreign country.</p>
+                </div>
+                <div class="star-box">
+                    <strong>Academic Transition</strong>
+                    <p>Adapting from Moroccan CPGE methodologies to the French <em>Grande &Eacute;cole</em> engineering curriculum and team-based project culture.</p>
+                </div>
+                <div class="star-box">
+                    <strong>Multilingual Fluency</strong>
+                    <p>Working daily across French, Arabic, and English (while learning German), collaborating with diverse international cohorts.</p>
+                </div>
+            </div>
+            <p style="margin-top:14px; margin-bottom:0; color:var(--muted); font-size:0.95em;">
+                <strong>Why still explore target destinations?</strong> Even though mobility is not required
+                in my case, I remain open to an <em>optional</em> exchange or international internship if it
+                brings strong technical added value in cybersecurity, cloud infrastructure, or AI-driven
+                network defense.
+            </p>
+        </div>
+
         <div class="sub-tabs" role="tablist">
-            <button class="sub-tab-btn active" data-group="mob" data-tab="mob-dest" onclick="showSubTab('mob', 'mob-dest')">Target Destinations</button>
+            <button class="sub-tab-btn active" data-group="mob" data-tab="mob-dest" onclick="showSubTab('mob', 'mob-dest')">Optional Destinations</button>
             <button class="sub-tab-btn" data-group="mob" data-tab="mob-lv2" onclick="showSubTab('mob', 'mob-lv2')">LV2 &mdash; German</button>
             <button class="sub-tab-btn" data-group="mob" data-tab="mob-pce" onclick="showSubTab('mob', 'mob-pce')">PCE &amp; Intercultural</button>
         </div>
@@ -911,7 +998,7 @@
                 </p>
                 <div class="placeholder-note">
                     <strong>To complete during S7&ndash;S8:</strong> add reflections from INP-ENSEEIHT International Day,
-                    intercultural communication coursework (PCE), and links to your 3 target mobility dossiers.
+                    intercultural communication coursework (PCE), and any additional intercultural experiences.
                 </div>
             </div>
         </div>
@@ -941,8 +1028,6 @@
                     <em>Skills:</em> confidentiality, empathy, organization, administrative rigor.
                 </p>
             </div>
-
-           
 
             <div class="card" style="margin-bottom:0;">
                 <div class="card-header">
@@ -1085,7 +1170,7 @@
                     </div>
                     <div class="star-box">
                         <strong>R &mdash; Result</strong>
-                        <p>Delivered a fully operational, segmented, and documented corporate network infrastructure ready for team handover.<!-- TODO: Add concrete figures if authorized (e.g., # of users, VLANs, sites, devices) --></p>
+                        <p>Delivered a fully operational, segmented, and documented corporate network infrastructure ready for team handover.</p>
                     </div>
                 </div>
                 <div class="takeaway">
@@ -1100,7 +1185,7 @@
             </div>
         </div>
 
-        <!-- Sub-tab: PEP & Role Models -->
+        <!-- Sub-tab: PEP & Role Models (UPDATED) -->
         <div id="car-pep" class="sub-panel" data-group="car">
             <div class="card">
                 <div class="card-header">
@@ -1108,26 +1193,85 @@
                     <span class="date-tag">CAM Module</span>
                 </div>
                 <p>
-                    To keep my international mobility and S8/S10 internship strategy grounded in real career
-                    paths, this section documents 3 analyzed alumni / My Job Glasses role models in Networks,
-                    Cybersecurity, and Systems Engineering.
+                    To keep my S8/S10 internship strategy and long-term career goals grounded in real engineering
+                    trajectories, this section highlights three inspiring professionals I selected as role models
+                    in <strong>Networks, Cybersecurity, Systems Architecture, and Digital Innovation</strong>.
                 </p>
-                <div class="grid-3">
-                    <div class="placeholder-note">
-                        <strong style="color:var(--primary);">Role Model #1</strong><br>
-                        Name / Job title / Company / Country<br>
-                        Key career takeaways &amp; link to Mobility #1 (e.g., Berlin).
+
+                <div class="grid-3" style="margin-top:20px;">
+                    <!-- Role Model 1: Lucas Jerome -->
+                    <div class="role-card">
+                        <div>
+                            <h4>Lucas Jerome</h4>
+                            <div class="role-meta">Role Model #1 &middot; Systems &amp; Network Engineering</div>
+                            <p style="font-size:0.93em; margin:8px 0;">
+                                Selected for his hands-on career trajectory bridging robust infrastructure design,
+                                system reliability, and operational problem-solving in complex technical environments.
+                            </p>
+                            <ul class="clean-list" style="font-size:0.9em;">
+                                <li>Strong focus on maintainable, scalable architectures rather than quick fixes.</li>
+                                <li>Continuous adaptation to evolving cloud, container, and automation ecosystems.</li>
+                                <li>Clear technical communication with both engineering teams and stakeholders.</li>
+                            </ul>
+                        </div>
+                        <div class="role-takeaway">
+                            <strong>What inspires me:</strong> Mirrors my goal in the ASR track to master
+                            foundational networking (VLAN, OSPF, Linux, Docker) before scaling into enterprise
+                            cloud and DevSecOps roles.
+                        </div>
                     </div>
-                    <div class="placeholder-note">
-                        <strong style="color:var(--primary);">Role Model #2</strong><br>
-                        Name / Job title / Company / Country<br>
-                        Key career takeaways &amp; link to Mobility #2 (e.g., Montreal).
+
+                    <!-- Role Model 2: Hafsa Boanani -->
+                    <div class="role-card">
+                        <div>
+                            <h4>Hafsa Boanani</h4>
+                            <div class="role-meta">Role Model #2 &middot; Cybersecurity &amp; Digital Transformation</div>
+                            <p style="font-size:0.93em; margin:8px 0;">
+                                Selected for her inspiring path as an engineer navigating international environments
+                                and combining strong technical expertise with leadership and collaborative impact.
+                            </p>
+                            <ul class="clean-list" style="font-size:0.9em;">
+                                <li>Demonstrates how analytical rigor and cross-cultural adaptability open doors globally.</li>
+                                <li>Balances deep technical foundations with strategic project vision.</li>
+                                <li>Champions diversity, clarity, and structured teamwork in tech organizations.</li>
+                            </ul>
+                        </div>
+                        <div class="role-takeaway">
+                            <strong>What inspires me:</strong> Resonates strongly with my own academic transition
+                            from Morocco to France and my ambition to grow in international, multidisciplinary
+                            engineering teams.
+                        </div>
                     </div>
-                    <div class="placeholder-note">
-                        <strong style="color:var(--primary);">Role Model #3</strong><br>
-                        Name / Job title / Company / Country<br>
-                        Key career takeaways &amp; link to Mobility #3 (e.g., Bern).
+
+                    <!-- Role Model 3: Rémi Kanowski -->
+                    <div class="role-card">
+                        <div>
+                            <h4>R&eacute;mi Kanowski</h4>
+                            <div class="role-meta">Role Model #3 &middot; Security, Software &amp; Applied Innovation</div>
+                            <p style="font-size:0.93em; margin:8px 0;">
+                                Selected for his pragmatic engineering mindset, connecting low-level technical
+                                mastery with modern automation and real-world security or software challenges.
+                            </p>
+                            <ul class="clean-list" style="font-size:0.9em;">
+                                <li>Emphasizes testing, verification, and understanding systems from first principles.</li>
+                                <li>Bridges development practices with infrastructure and operational security.</li>
+                                <li>Shows the value of personal projects, open-source curiosity, and steady iteration.</li>
+                            </ul>
+                        </div>
+                        <div class="role-takeaway">
+                            <strong>What inspires me:</strong> Aligns closely with my projects in AI-based intrusion
+                            detection (Python, scikit-learn, Wireshark) and my target S8/S10 roles in
+                            cybersecurity and DevSecOps.
+                        </div>
                     </div>
+                </div>
+
+                <div class="takeaway" style="margin-top:22px;">
+                    <strong>Synthesis &amp; Action Plan:</strong> Across these three profiles, three common levers
+                    stand out for my career roadmap: (1) <em>deep hands-on mastery</em> of networks, Linux, and
+                    security-by-design; (2) <em>bridging infrastructure with automation and AI</em>; and
+                    (3) <em>leveraging international adaptability and clear communication</em> in multidisciplinary
+                    teams.
                 </div>
             </div>
         </div>
